@@ -9,7 +9,7 @@ require('dotenv').config()
 // middleware
 app.use(express.json());
 app.use(cors({
-    origin: ['http://localhost:3000', 'https://book-app-frontend-topaz.vercel.app/'],
+    origin: ['http://localhost:3000', 'https://book-app-frontend-topaz.vercel.app'],
     credentials: true
 }))
 
